@@ -1,0 +1,42 @@
+lib/
+├── main.dart                          # نقطة الانطلاق وإعدادات الثيم واللغة
+├── core/                              # الملفات المشتركة لكل التطبيق
+│   ├── constants/
+│   │   └── app_strings.dart           # النصوص الثابتة (الأساسية، المفضلة، إلخ)
+│   └── services/
+│       └── permission_service.dart     # خدمة إدارة صلاحيات التخزين
+├── data/                              # طبقة البيانات (الموديلات)
+│   └── models/
+│       ├── book_model.dart            # موديل الكتاب (isFavorite, lastPage)
+│       ├── category_model.dart        # موديل الأقسام (bookIds)
+│       └── snippet_model.dart         # موديل المقتطفات (text, note)
+├── features/                          # الميزات المقسمة حسب الوظيفة
+│   ├── library/                       # ميزة المكتبة والأقسام
+│   │   ├── providers/
+│   │   │   ├── library_provider.dart  # محرك مسح الملفات ودمج البيانات
+│   │   │   ├── category_provider.dart # إدارة الأقسام وحفظها
+│   │   │   └── favorites_provider.dart# فلترة الكتب المفضلة
+│   │   ├── services/
+│   │   │   └── file_scanner_service.dart # البحث عن ملفات PDF في الجهاز
+│   │   └── views/
+│   │       ├── library_view.dart      # واجهة عرض كل الكتب
+│   │       ├── favorites_view.dart    # واجهة الكتب المفضلة
+│   │       └── category_view.dart     # واجهة الأقسام والمجلدات
+│   ├── reader/                        # ميزة القارئ والـ OCR
+│   │   ├── providers/
+│   │   │   ├── reader_provider.dart   # حالة الصفحة الحالية والنص المحدد
+│   │   │   └── appendix_provider.dart # إدارة قائمة المقتطفات والملاحظات
+│   │   ├── services/
+│   │   │   └── ocr_service.dart       # محرك استخراج النصوص من الصور
+│   │   └── views/
+│   │       ├── reader_view.dart       # واجهة عرض الـ PDF والتفاعل معه
+│   │       └── appendix_view.dart     # واجهة عرض الملحق والاقتباسات
+│   ├── navigation/                    # نظام التنقل السفلي
+│   │   ├── providers/
+│   │   │   └── navigation_provider.dart # إدارة التبويب النشط
+│   │   └── main_nav_screen.dart       # الشاشة الرئيسية (BottomNavBar)
+│   └── settings/                      # الإعدادات والثيم
+│       ├── providers/
+│       │   └── theme_provider.dart    # إدارة الوضع الليلي/العادي
+│       └── views/
+│           └── settings_view.dart     # واجهة التحكم في الإعدادات

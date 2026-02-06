@@ -1,0 +1,30 @@
+name: maktaba
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.2.0
+  path_provider: ^2.1.2
+  permission_handler: ^11.3.1
+  syncfusion_flutter_pdfviewer: ^31.1.21 # For viewing and selecting text
+  google_mlkit_text_recognition: ^0.11.0
+  google_mlkit_commons: ^0.6.1
+  device_info_plus: ^11.1.0
+  shared_preferences: ^2.2.2
+  pdfx: ^2.9.2
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
